@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: service-readiness-scorecard
+abstract: "Score whether a service is production-ready based on health checks, docs, logging, config, and release metadata."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/service-readiness-scorecard

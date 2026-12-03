@@ -1,0 +1,53 @@
+[
+  {
+    "name": "docs",
+    "score": 1,
+    "max_score": 1,
+    "findings": [],
+    "remediation": []
+  },
+  {
+    "name": "health",
+    "score": 0,
+    "max_score": 1,
+    "findings": [
+      "no health/readiness indicator found"
+    ],
+    "remediation": [
+      "Expose a health or readiness check (for example a /health or /ready endpoint) and name it with one of the health policy terms."
+    ]
+  },
+  {
+    "name": "logging",
+    "score": 0,
+    "max_score": 1,
+    "findings": [
+      "no logging indicator found"
+    ],
+    "remediation": [
+      "Configure a logger (for example Python's logging module or structlog) and log startup, requests, and errors."
+    ]
+  },
+  {
+    "name": "config",
+    "score": 0,
+    "max_score": 1,
+    "findings": [
+      "no config example artifact found"
+    ],
+    "remediation": [
+      "Commit a config example such as .env.example listing every setting the service reads, with safe placeholder values."
+    ]
+  },
+  {
+    "name": "release",
+    "score": 1,
+    "max_score": 2,
+    "findings": [
+      "missing CI workflow"
+    ],
+    "remediation": [
+      "Add a CI workflow under .github/workflows that runs the tests on every push."
+    ]
+  }
+]

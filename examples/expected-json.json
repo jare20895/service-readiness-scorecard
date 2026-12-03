@@ -1,0 +1,37 @@
+[
+  {
+    "name": "docs",
+    "score": 1,
+    "max_score": 1,
+    "findings": [],
+    "remediation": []
+  },
+  {
+    "name": "health",
+    "score": 1,
+    "max_score": 1,
+    "findings": [],
+    "remediation": []
+  },
+  {
+    "name": "logging",
+    "score": 1,
+    "max_score": 1,
+    "findings": [],
+    "remediation": []
+  },
+  {
+    "name": "config",
+    "score": 1,
+    "max_score": 1,
+    "findings": [],
+    "remediation": []
+  },
+  {
+    "name": "release",
+    "score": 2,
+    "max_score": 2,
+    "findings": [],
+    "remediation": []
+  }
+]
